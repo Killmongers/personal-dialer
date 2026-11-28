@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.swastik.dialer.app-mergeDebugResources-37:/layout/activity_settings.xml",
+        "source": "com.swastik.dialer.app-main-40:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-mergeDebugResources-37:/layout/fragment_tab.xml",
+        "source": "com.swastik.dialer.app-main-40:/layout/fragment_tab.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-mergeDebugResources-37:/layout/view_dialpad.xml",
+        "source": "com.swastik.dialer.app-main-40:/layout/view_dialpad.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-mergeDebugResources-37:/layout/activity_main.xml",
+        "source": "com.swastik.dialer.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-mergeDebugResources-37:/layout/fragment_contacts.xml",
+        "source": "com.swastik.dialer.app-main-40:/layout/fragment_contacts.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-mergeDebugResources-37:/layout/activity_in_call.xml",
+        "source": "com.swastik.dialer.app-main-40:/layout/activity_in_call.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-mergeDebugResources-37:/layout/item_recent_call.xml",
+        "source": "com.swastik.dialer.app-main-40:/layout/item_recent_call.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-mergeDebugResources-37:/layout/item_t9_suggestion.xml",
+        "source": "com.swastik.dialer.app-main-40:/layout/item_t9_suggestion.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-mergeDebugResources-37:/layout/item_contact_row.xml",
+        "source": "com.swastik.dialer.app-main-40:/layout/item_contact_row.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-mergeDebugResources-37:/layout/fragment_recents.xml",
+        "source": "com.swastik.dialer.app-main-40:/layout/fragment_recents.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-mergeDebugResources-37:/layout/bottom_sheet_caller_actions.xml",
+        "source": "com.swastik.dialer.app-main-40:/layout/bottom_sheet_caller_actions.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-mergeDebugResources-37:/layout/item_favorite_tile.xml",
+        "source": "com.swastik.dialer.app-main-40:/layout/item_favorite_tile.xml"
+    }
+]

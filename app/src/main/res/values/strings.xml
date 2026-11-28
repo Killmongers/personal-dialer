@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone</string>
+    <string name="settings_title">Dialer Settings</string>
+    <string name="search_hint">Search contacts &amp; numbers</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_recents">Recents</string>
+    <string name="tab_contacts">Contacts</string>
+    <string name="empty_favorites">Star your favorite contacts in Contacts to quick-dial them here.</string>
+    <string name="empty_recents">No recent calls yet</string>
+    <string name="empty_missed">No missed calls</string>
+    <string name="empty_contacts">No contacts saved on device</string>
+</resources>

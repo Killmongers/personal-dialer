@@ -1,0 +1,194 @@
+[
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_call_end.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_call_end.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_music_note.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_music_note.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_bg_dialpad_sheet.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/bg_dialpad_sheet.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_sim_card.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_sim_card.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_contacts.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_contacts.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_settings.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_mic_off.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_mic_off.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/layout_activity_main.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_star_filled.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_star_filled.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_call.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_call.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_call_received.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_call_received.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/layout_item_t9_suggestion.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/layout/item_t9_suggestion.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_delete.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_bg_search_pill.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/bg_search_pill.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_volume_up.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_volume_up.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_call_made.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_call_made.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/layout_item_contact_row.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/layout/item_contact_row.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_pause.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_pause.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_swap_calls.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_swap_calls.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/layout_fragment_contacts.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/layout/fragment_contacts.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/layout_fragment_tab.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/layout/fragment_tab.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/layout_view_dialpad.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/layout/view_dialpad.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_bg_dial_key.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/bg_dial_key.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/layout_activity_settings.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_dialpad.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_dialpad.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_bluetooth.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_bluetooth.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_sms.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_sms.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/layout_activity_in_call.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/layout/activity_in_call.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_backspace.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_backspace.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/layout_item_recent_call.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/layout/item_recent_call.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_bg_circle_avatar.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/bg_circle_avatar.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_mic.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_mic.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_person_add.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_person_add.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_close.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/layout_fragment_recents.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/layout/fragment_recents.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_star_outline.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_star_outline.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_history.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_content_copy.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_content_copy.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_call_missed.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_call_missed.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/layout_item_favorite_tile.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/layout/item_favorite_tile.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/layout_bottom_sheet_caller_actions.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/layout/bottom_sheet_caller_actions.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.swastik.dialer.app-debug-38:/drawable_ic_search.xml.flat",
+        "source": "com.swastik.dialer.app-main-40:/drawable/ic_search.xml"
+    }
+]

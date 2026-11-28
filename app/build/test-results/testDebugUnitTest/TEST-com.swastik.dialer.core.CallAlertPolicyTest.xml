@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.swastik.dialer.core.CallAlertPolicyTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-28T13:57:30.773Z" hostname="arch" time="0.002">
+  <properties/>
+  <testcase name="respectsNormalVibrateSilentRingerModes" classname="com.swastik.dialer.core.CallAlertPolicyTest" time="0.001"/>
+  <testcase name="usesCallWaitingToneInsteadOfFullRingtoneDuringExistingCall" classname="com.swastik.dialer.core.CallAlertPolicyTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

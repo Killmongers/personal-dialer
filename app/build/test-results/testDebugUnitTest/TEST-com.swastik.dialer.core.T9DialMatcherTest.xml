@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.swastik.dialer.core.T9DialMatcherTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-28T13:57:30.807Z" hostname="arch" time="0.001">
+  <properties/>
+  <testcase name="matchesTextQueriesCaseInsensitively" classname="com.swastik.dialer.core.T9DialMatcherTest" time="0.001"/>
+  <testcase name="matchesWordInitialsAndLastTenPhoneDigits" classname="com.swastik.dialer.core.T9DialMatcherTest" time="0.0"/>
+  <testcase name="matchesT9DigitsAgainstContactNameAndRanksExactPrefixFirst" classname="com.swastik.dialer.core.T9DialMatcherTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dialer_primary">#A8C7FA</color>
+    <color name="dialer_on_primary">#062E6F</color>
+    <color name="dialer_primary_container">#0842A0</color>
+    <color name="dialer_on_primary_container">#D3E3FD</color>
+
+    <color name="dialer_secondary_container">#004A77</color>
+    <color name="dialer_on_secondary_container">#C2E7FF</color>
+
+    <color name="dialer_background">#121316</color>
+    <color name="dialer_surface">#121316</color>
+    <color name="dialer_surface_container">#1E1F23</color>
+    <color name="dialer_surface_container_high">#2A2C32</color>
+    <color name="dialer_on_surface">#E3E3E3</color>
+    <color name="dialer_on_surface_variant">#9AA0A6</color>
+    <color name="dialer_outline">#3C4043</color>
+
+    <color name="dialer_banner_bg">#1F2A3C</color>
+    <color name="dialer_banner_text">#A8C7FA</color>
+
+    <color name="call_accept_green">#34A853</color>
+    <color name="call_decline_red">#EA4335</color>
+    <color name="call_missed_red">#F28B82</color>
+    <color name="call_incoming_blue">#8AB4F8</color>
+    <color name="call_outgoing_green">#81C995</color>
+</resources>

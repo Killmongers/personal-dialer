@@ -1,0 +1,9 @@
+com.swastik.dialer.app-pngs-0 /home/swastik/Projects/personal-dialer/app/build/generated/res/pngs/release
+com.swastik.dialer.app-updated_navigation_xml-1 /home/swastik/Projects/personal-dialer/app/build/generated/updated_navigation_xml/release
+com.swastik.dialer.app-packageReleaseResources-2 /home/swastik/Projects/personal-dialer/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.swastik.dialer.app-packageReleaseResources-3 /home/swastik/Projects/personal-dialer/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.swastik.dialer.app-merged-not-compiled-resources-4 /home/swastik/Projects/personal-dialer/app/build/intermediates/merged-not-compiled-resources/release
+com.swastik.dialer.app-release-5 /home/swastik/Projects/personal-dialer/app/build/intermediates/merged_res/release/mergeReleaseResources
+com.swastik.dialer.app-main-6 /home/swastik/Projects/personal-dialer/app/src/main/res
+com.swastik.dialer.app-release-7 /home/swastik/Projects/personal-dialer/app/src/release/res
+gradleHome-0 /home/swastik/.gradle
